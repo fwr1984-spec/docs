@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fady's Library</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f1e8;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #2d2923;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      padding: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 35px 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .icon {
+      font-size: 55px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #777;
+      margin-bottom: 30px;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      font-size: 16px;
+      direction: ltr;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      background: #6b4f32;
+      color: white;
+      font-size: 17px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .message {
+      margin-top: 18px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="card">
+
+      <div class="icon">📚</div>
+
+      <h1>Fady's Library</h1>
+
+      <p class="subtitle">
+        مكتبتك الخاصة
+      </p>
+
+      <input
+        type="email"
+        id="email"
+        placeholder="البريد الإلكتروني"
+      >
+
+      <input
+        type="password"
+        id="password"
+        placeholder="كلمة المرور"
+      >
+
+      <button onclick="login()">
+        تسجيل الدخول
+      </button>
+
+      <div class="message" id="message"></div>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    function login() {
+
+      const email =
+        document.getElementById("email").value;
+
+      const password =
+        document.getElementById("password").value;
+
+      const message =
+        document.getElementById("message");
+
+      if (!email || !password) {
+
+        message.innerText =
+          "من فضلك أدخل البريد الإلكتروني وكلمة المرور.";
+
+        return;
+      }
+
+      message.innerText =
+        "جاري تسجيل الدخول...";
+
+    }
+
+  </script>
+
+</body>
+</html>
